@@ -25,7 +25,7 @@ No subscription. No paid API. Your camera frames and garment image stay on your 
 
 Mirror takes a frame from your webcam and uses the open-source **FASHN VTON 1.5** model to generate a new image of you wearing the selected clothing. It runs on your laptop, using your NVIDIA GPU when available.
 
-This is an AI-rendered preview, not a clothing sticker or a continuous cloth simulation. It refreshes after each render finishes, so movement appears with a delay. On the tested RTX 4050 laptop, renders in the included session screenshots took about **40–120 seconds per frame**. Your results will vary with your camera view, GPU load, temperature, and settings.
+This is an AI-rendered preview, not a clothing sticker or a continuous cloth simulation. It refreshes after each render finishes, so movement appears with a delay. On the tested RTX 4050 laptop, a render took about **40–120 seconds per frame**, and some took longer. Results can be imperfect: clothing shape, pattern, drape, body edges, or details may be changed or inaccurate. Treat it as a slow visual preview, not an exact fit or sizing tool.
 
 > **GitHub hosts the source code, not the live fitting room.** The app needs a local Python server and a compatible GPU, so GitHub Pages cannot run the try-on model. Clone or download this repository and launch it on your Windows laptop.
 
@@ -83,7 +83,7 @@ If Node.js is not installed, install the LTS version from [nodejs.org](https://n
 
 Double-click **`Install Local AI.bat`** and wait for the setup-complete message. The installer can install Python 3.12 through Windows Package Manager if it is missing.
 
-**The first setup is a large download.** It installs PyTorch with NVIDIA support, then downloads the try-on model and helper models. The main model is about 2 GB, with additional packages and model files on top. Download time depends on your internet connection; on some connections this can take a while. Keep the installer window open until it says setup is complete.
+**Budget about one hour for the first setup.** It installs PyTorch with NVIDIA support, then downloads the try-on model and helper models. The main model is about 2 GB, with additional packages and model files on top. A slower or unstable internet connection can make setup take longer. Keep the installer window open until it says setup is complete.
 
 The weights are downloaded from Hugging Face. After setup, try-on generation runs locally. Your camera frames and selected clothing photos are not uploaded.
 
