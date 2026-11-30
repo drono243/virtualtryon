@@ -1,0 +1,17 @@
+# Local Python environment and downloaded AI assets (several GB)
+.venv/
+models/
+vendor/
+fashn-vton-source.zip
+fashn-vton-1.5-main/
+
+# Python and local runtime files
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+
+# Local generated previews
+output*.png
+tryon-output/
+

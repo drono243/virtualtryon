@@ -1,0 +1,4 @@
+.launch-notice{border:1px solid #b7944b;background:#2b2517;color:#f2dfb4;padding:14px 16px;margin:14px 0 0;border-radius:6px;display:flex;flex-direction:column;gap:5px;font-size:12px}
+.launch-notice[hidden]{display:none}
+.launch-notice span{font-size:11px;line-height:1.5;color:#d3c59e}
+

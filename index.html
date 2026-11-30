@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111311">
+  <title>Mirror — Local AI Try-On</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="launch.css">
+  <link rel="stylesheet" href="upload.css">
+  <link rel="stylesheet" href="ai.css">
+</head>
+<body>
+  <main class="shell">
+    <div class="launch-notice" id="launchNotice" hidden><strong>Open the app through its launcher</strong><span>Close this tab and double-click <b>Start Live Try-On.bat</b> in the app folder.</span></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Mirror home"><span class="brand-mark">M</span><span>MIRROR<span class="brand-dot">.</span></span></a>
+      <span class="local-pill"><span></span> FREE · LOCAL AI · CAMERA STAYS HERE</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">YOUR PERSONAL FITTING ROOM</p>
+      <h1>See it on <em>you.</em></h1>
+      <p class="subhead">A local AI preview from your live camera and a clothing image.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="mirror-panel">
+        <div class="mirror-topline"><span><i class="live-dot"></i> LOCAL AI MIRROR</span><span id="status">AI setup needed</span></div>
+        <div class="mirror-stage" id="stage">
+          <video id="camera" autoplay playsinline muted></video>
+          <img id="aiResult" alt="AI-generated try-on preview">
+          <div class="stage-prompt" id="prompt"><div class="camera-icon">◎</div><strong id="promptTitle">Your mirror is ready</strong><span id="promptText">Choose a garment, then start the local AI preview</span><button class="primary" id="start">Start local AI try-on <span>→</span></button></div>
+          <div class="stage-hint" id="hint"></div>
+          <button class="view-toggle" id="viewToggle" hidden>Show live camera</button>
+        </div>
+        <div class="mirror-bottom"><span><kbd>ESC</kbd> Stop camera</span><span id="updateNote">AI result refreshes when each local render finishes</span></div>
+      </div>
+
+      <aside class="controls">
+        <div class="control-heading"><div><p class="eyebrow">THE LOOK</p><h2>Choose clothing</h2></div><span class="step">01 / 02</span></div>
+        <div class="garment-card" id="garmentCard">
+          <div class="garment-preview" id="garmentPreview"><div class="garment-placeholder">👕</div></div>
+          <div class="garment-copy"><strong id="garmentName">No garment selected</strong><span id="garmentDetail">Choose a product image</span></div>
+          <label class="change-button" for="garmentFile" title="Choose a garment photo">＋</label>
+          <input type="file" id="garmentFile" accept="image/png,image/jpeg,image/webp" hidden>
+        </div>
+        <label class="dropzone" id="dropZone" for="garmentFile" tabindex="0" role="button" aria-label="Choose or drop a garment image">
+          <span class="drop-icon">＋</span><span class="drop-copy"><strong>Drop a clothing image here</strong><small>or <u>browse files</u> · PNG, JPG, WebP</small></span><span class="drop-arrow">↗</span>
+        </label>
+        <p class="microcopy">Use a clear store photo. The AI redraws the clothing onto each camera frame; no cutout is needed.</p>
+
+        <div class="divider"></div>
+        <div class="field-row"><label for="category">Clothing type</label><select id="category"><option value="tops">Top / jacket</option><option value="bottoms">Pants / skirt</option><option value="one-pieces">Dress / one-piece</option></select></div>
+        <div class="field-row"><label for="photoType">Product image shows</label><select id="photoType"><option value="flat-lay">Garment only</option><option value="model">A person wearing it</option></select></div>
+        <div class="privacy-note"><span>✳</span><p><strong>Free and local.</strong><br>Your camera frames and garment image are processed on this laptop.</p></div>
+        <button class="text-button" id="stop">Turn off camera</button>
+      </aside>
+    </section>
+    <footer>LOCAL AI TRY-ON · PREVIEW QUALITY AND SPEED DEPEND ON YOUR LAPTOP</footer>
+  </main>
+  <script>
+    if (location.protocol === "file:") document.querySelector("#launchNotice").hidden = false;
+  </script>
+  <script src="upload.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+

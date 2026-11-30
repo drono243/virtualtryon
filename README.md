@@ -8,7 +8,7 @@
 
 No subscription. No paid API. Your camera frames and garment image stay on your laptop.
 
-<img src="assets/screenshots/01-first-ai-preview.png" alt="Mirror showing an AI try-on preview" width="900">
+<img src="assets/screenshots/01-first-ai-preview.jpg" alt="Mirror showing an AI try-on preview" width="900">
 
 <br>
 
@@ -36,7 +36,7 @@ This is an AI-rendered preview, not a clothing sticker or a continuous cloth sim
 The model redraws the camera frame with the selected clothing. Use **Show live camera** to compare with your camera view.
 
 <p align="center">
-  <img src="assets/screenshots/01-first-ai-preview.png" alt="AI-generated clothing preview from the webcam" width="900">
+  <img src="assets/screenshots/01-first-ai-preview.jpg" alt="AI-generated clothing preview from the webcam" width="900">
 </p>
 
 ### Live camera view
@@ -44,7 +44,7 @@ The model redraws the camera frame with the selected clothing. Use **Show live c
 The camera view remains available while the AI generates the next frame.
 
 <p align="center">
-  <img src="assets/screenshots/02-live-camera.png" alt="Live camera view in Mirror" width="900">
+  <img src="assets/screenshots/02-live-camera.jpg" alt="Live camera view in Mirror" width="900">
 </p>
 
 ### Full app layout
@@ -52,7 +52,7 @@ The camera view remains available while the AI generates the next frame.
 Choose a garment image, clothing category, and the type of product photo.
 
 <p align="center">
-  <img src="assets/screenshots/03-ai-preview-full-window.png" alt="Mirror app with clothing controls and AI preview" width="900">
+  <img src="assets/screenshots/03-ai-preview-full-window.jpg" alt="Mirror app with clothing controls and AI preview" width="900">
 </p>
 
 ### Local GPU render log
@@ -60,7 +60,7 @@ Choose a garment image, clothing category, and the type of product photo.
 The session log confirms generation on the NVIDIA RTX 4050 Laptop GPU and shows example render times.
 
 <p align="center">
-  <img src="assets/screenshots/04-render-speed-evidence.png" alt="Local AI model running on the RTX 4050 with render timings" width="900">
+  <img src="assets/screenshots/04-render-speed-evidence.jpg" alt="Local AI model running on the RTX 4050 with render timings" width="900">
 </p>
 
 ## Getting started on Windows
